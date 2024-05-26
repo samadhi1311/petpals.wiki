@@ -1,4 +1,4 @@
-# 1.1 Background
+# Background
 In Sri Lanka, the rising population of homeless animals is a pressing concern that demands
 our attention. Abandoned and often left to suffer, these animals deserve a brighter future.
 Our proposal outlines a dedicated web platform designed to connect potential adopters,
@@ -8,17 +8,17 @@ community responsibility. Our mission is to reduce the suffering of homeless ani
 create a more compassionate society. Join us on this journey to make a lasting impact on
 the lives of these vulnerable beings and their communities.
 
-# 1.2 Problem Statement
+# Problem Statement
 This project aims to provide a digital solution to rescue and rehabilitate stray animals. Our
 the mission is to facilitate the adoption process by connecting potential pet parents with homeless
 animals effortlessly while saving lives and nurturing a culture of care and compassion.
 
-# 1.3 Scope of study
+# Scope of study
 This encompasses user research, interface design, backend development, testing, and de-
 ployment. Ongoing maintenance and updates will also be part of the project to ensure the
 website remains functional and relevant to the user’s needs.
 
-# 1.4 Objectives
+# Objectives
 **Main Objective**: Develop a user-friendly web application that enables potential pet owners
 to discover and adopt homeless animals seamlessly.
 
@@ -41,7 +41,7 @@ questions related to the adoption process and the web application.
 and growth of the web application by seeking partnerships, funding opportunities, and
 community support.
 
-# 1.5 Benefits
+# Benefits
 * Improved Animal Welfare: By offering animals a pathway to loving homes, our web application significantly improves their welfare, ensuring they receive the care, attention, and shelter they deserve. 
 * Reduced Stray Population: Through successful adoptions and efficient rescue operations, the project plays a vital role in reducing the population of stray animals on our streets, leading to safer and cleaner communities.
 * Education and Awareness: The project includes educational resources to promote
